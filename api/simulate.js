@@ -13,7 +13,7 @@ export default async function handler(req, res) {
     return res.status(500).json({ error: "Server is missing GEMINI_API_KEY. Add it in Vercel project settings." });
   }
 
-  const model = "gemini-2.0-flash";
+  const model = "gemini-2.5-flash";
 
   try {
     const upstream = await fetch(
